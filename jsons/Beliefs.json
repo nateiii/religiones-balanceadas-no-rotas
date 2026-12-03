@@ -3,26 +3,26 @@
     {
         "name": "Ancestor Worship",
         "type": "Pantheon",
-        "uniques": ["[+5 Culture, +5 Gold] from every [Shrine]",
-                    "[+5 Culture, +10 Gold] from every [Temple]"]
+        "uniques": ["[+3 Culture, +2 Gold] from every [Shrine]",
+                    "[+5 Culture, +5 Gold] from every [Temple]"]
     },
     {
         "name": "Dance of the Aurora",
         "type": "Pantheon",
-        "uniques": ["[+45]% Yield from every [Tundra]",
-                    "[+6 Gold] from every [Snow]"]
+        "uniques": ["[+30]% Yield from every [Tundra]",
+                    "[+3 Gold] from every [Snow]"]
     },
     {
         "name": "Desert Folklore",
         "type": "Pantheon",
-        "uniques": ["[+25]% Yield from every [Desert]",
-                    "[+3 Culture] from every [Oasis]",
-                    "[+3 Gold] from every [Flood plains]"]
+        "uniques": ["[+20]% Yield from every [Desert]",
+                    "[+2 Culture] from every [Oasis]",
+                    "[+2 Gold] from every [Flood plains]"]
     },
     {
         "name": "Faith Healers",
         "type": "Pantheon",
-        "uniques": ["[All] Units adjacent to this city heal [+40] HP per turn when healing",
+        "uniques": ["[All] Units adjacent to this city heal [+20] HP per turn when healing",
                     "[All] Units heal [+5] HP per turn when healing"]
         
     },
@@ -30,18 +30,18 @@
         "name": "Fertility Rites",
         "type": "Pantheon",
         "uniques": ["[+15]% growth [in this city]",
-                    "[+30]% Yield from every [Plains]"]
+                    "[+15]% Yield from every [Plains]"]
       
     },
     {
         "name": "God of Craftsman",
         "type": "Pantheon",
-        "uniques": ["[+4 Production, +5 Food, +3 Faith] [in cities following this religion]"]
+        "uniques": ["[+4 Production, +5 Food, +3 Faith] [in capital]"]
     },
     {
         "name": "God of the Open Sky",
         "type": "Pantheon",
-        "uniques": ["[+4 Culture, +1 Happiness] from every [Pasture]"]
+        "uniques": ["[+2 Culture, +1 Faith] from every [Pasture]"]
                    
     },
     {
@@ -63,7 +63,7 @@
     {
         "name": "Goddess of Festivals",
         "type": "Pantheon",
-        "uniques": ["[+4 Culture, +3 Faith, +2 Science] from every [Wine]", "[+4 Culture, +3 Faith, +2 Science] from every [Incense]"]
+        "uniques": ["[+4 Culture, +2 Faith, +2 Science] from every [Wine]", "[+4 Culture, +2 Faith, +2 Science] from every [Incense]"]
     },
     {
         "name": "Goddess of Love",
@@ -78,19 +78,19 @@
     {
         "name": "Goddess of the Hunt",
         "type": "Pantheon",
-        "uniques": ["[+2 Food, +3 Gold, +1 Happiness] from every [Camp]"]
+        "uniques": ["[+2 Food, +1 Gold] from every [Camp]"]
     },
     {
         "name": "Messenger of the Gods",
         "type": "Pantheon",
-        "uniques": ["[+13 Science] from each Trade Route"]
+        "uniques": ["[+15 Science] from each Trade Route"]
     },
     {
         "name": "Monument to the Gods",
         "type": "Pantheon",
-        "uniques": ["[+30]% Production when constructing [Ancient era] wonders [in cities following this religion]",
+        "uniques": ["[+40%] Production when constructing [Ancient era] wonders [in cities following this religion]",
             "[+30]% Production when constructing [Classical era] wonders [in cities following this religion]",
-            "[+30]% Production when constructing [Medieval era] wonders [in cities following this religion]"]
+            "[+20]% Production when constructing [Medieval era] wonders [in cities following this religion]"]
     },
     {
         "name": "One with Nature",
@@ -100,13 +100,13 @@
     {
         "name": "Oral Tradition",
         "type": "Pantheon",
-        "uniques": ["[+2 Culture, +2 Science, +1 Food] from every [Plantation]"]
+        "uniques": ["[+2 Culture, +1 Science, +1 Food] from every [Plantation]"]
     },
     {
         "name": "Religious Idols",
         "type": "Pantheon",
-        "uniques": ["[+3 Culture, +2 Faith, +1 Happiness] from every [Gold Ore]", "[+3 Culture, +2 Faith, +1 Happiness] from every [Silver]",
-            "[+7 Gold] [in cities following this religion]"]
+        "uniques": ["[+5 Culture, +1 Happiness] from every [Gold Ore]", "[+5 Culture, +1 Happiness] from every [Silver]",
+            "[+10 Gold] [in cities following this religion]"]
     },
     {
         "name": "Religious Settlements",
@@ -117,7 +117,7 @@
     {
         "name": "Sacred Path",
         "type": "Pantheon",
-        "uniques": ["[+6 Culture, +2 Happiness, +3 Faith] from every [Jungle]"]
+        "uniques": ["[+6 Culture, +1 Happiness, +3 Faith] from every [Jungle]"]
     },
     {
         "name": "Sacred Waters",
@@ -133,9 +133,9 @@
     {
         "name": "Asceticism",
         "type": "Follower",
-        "uniques": ["[+1 Happiness] from every [Shrine] <in cities with at least [5] [Followers of this Religion]>",
-                    "[+15]% [Culture] from every [Shrine] <in cities with at least [5] [Followers of this Religion]>",
-                    "[+1 Happiness, +5 Gold] from every [Temple] <in cities with at least [5] [Followers of this Religion]>"]
+        "uniques": ["[+2 Happiness] from every [Shrine] <in cities with at least [5] [Followers of this Religion]>",
+                    "[+20]% [Culture] from every [Shrine] <in cities with at least [5] [Followers of this Religion]>",
+                    "[+1 Happiness, +10 Gold] from every [Temple] <in cities with at least [5] [Followers of this Religion]>"]
     },
     {
         "name": "Holy architecture",
@@ -148,23 +148,23 @@
     {
         "name": "Choral Music",
         "type": "Follower",
-        "uniques": ["[+1 Happiness, +1 Culture, +4 Food] from every [Amphitheater] <in cities with at least [3] [Followers of this Religion]>"]
+        "uniques": ["[+1 Happiness, +5 Culture, +5 Food] from every [Amphitheater] <in cities with at least [5] [Followers of this Religion]>"]
     },
     {
         "name": "Divine inspiration",
         "type": "Follower",
-        "uniques": ["[+7 Faith, +1 Happiness] from every [Wonder]"]
+        "uniques": ["[+5 Faith, +1 Happiness] from every [Wonder]"]
     },
     {
         "name": "Feed the World",
         "type": "Follower",
-        "uniques": ["[+3 Food, +2 Production] from every [Shrine]", "[+3 Food, +2 Production] from every [Temple]"]
+        "uniques": ["[+3 Food, +2 Production] from every [Shrine]", "[+4 Food, +3 Production] from every [Temple]"]
     },
     {
         "name": "Guruship",
         "type": "Follower",
-        "uniques": ["[+3 Gold] [in cities following this religion] <in cities with at least [1] [Specialists]>",
-                    "[+20]% [Production] [in cities following this religion] <in cities with at least [1] [Specialists]>"]
+        "uniques": ["[+5 Gold] [in cities following this religion] <in cities with at least [1] [Specialists]>",
+                    "[+20]% [Production] [in cities following this religion] <in cities with at least [2] [Specialists]>"]
     },
     {
         "name": "Holy Warriors",
@@ -174,8 +174,8 @@
     {
         "name": "Liturgical Drama",
         "type": "Follower",
-        "uniques": ["[+5 Faith] from every [Amphitheater] <in cities with at least [3] [Followers of this Religion]>",
-                    "[+15]% [Food] from every [Amphitheater] <in cities with at least [3] [Followers of this Religion]>"]
+        "uniques": ["[+15 Faith] from every [Amphitheater] <in cities with at least [3] [Followers of this Religion]>",
+                    "[+20]% [Food] from every [Amphitheater] <in cities with at least [3] [Followers of this Religion]>"]
     },
     {
         "name": "Peace Gardens",
@@ -185,19 +185,19 @@
     {
         "name": "Religious Art",
         "type": "Follower",
-        "uniques": ["[+5 Culture, +30 Faith, +30 Gold] from every [Hermitage]"]
+        "uniques": ["[+15 Culture, +30 Faith, +30 Gold] from every [Hermitage]"]
     },
     {
         "name": "Religious Center",
         "type": "Follower",
         "uniques": ["[+2 Happiness] from every [Temple] <in cities with at least [5] [Followers of this Religion]>",
-                    "[+20]% [Faith] from every [Temple] <in cities with at least [5] [Followers of this Religion]>",
-                    "[+2 Happiness, +3 Faith] from every [Shrine] <in cities with at least [5] [Followers of this Religion]>"]
+                    "[+25]% [Faith] from every [Temple] <in cities with at least [5] [Followers of this Religion]>",
+                    "[+3 Faith] from every [Shrine] <in cities with at least [5] [Followers of this Religion]>"]
     },
     {
         "name": "Religious Community",
         "type": "Follower",
-        "uniques": ["[+2]% [Production] from every follower, up to [36]%"]
+        "uniques": ["[+2]% [Production] from every follower, up to [26]%"]
     },
     {
         "name": "Swords into Ploughshares",
@@ -214,17 +214,17 @@
     {
         "name": "Church Property",
         "type": "Founder",
-        "uniques": ["[+7 Gold] for each global city following this religion"]
+        "uniques": ["[+15 Gold] for each global city following this religion"]
     },
     {
         "name": "Initiation Rites",
         "type": "Founder",
-        "uniques": ["[+600 Gold] when a city adopts this religion for the first time <(modified by game speed)>"]
+        "uniques": ["[+400 Gold] when a city adopts this religion for the first time <(modified by game speed)>"]
     },
     {
         "name": "Interfaith Dialogue",
         "type": "Founder",
-        "uniques": ["When spreading religion to a city, gain [40] times the amount of followers of other religions as [Science]"]
+        "uniques": ["When spreading religion to a city, gain [25] times the amount of followers of other religions as [Science]"]
     },
     {
         "name": "Papal Primacy",
@@ -236,22 +236,22 @@
     {
         "name": "Peace Loving",
         "type": "Founder",
-        "uniques": ["[+4 Science] from every [3] global followers [in non-enemy foreign cities]"]
+        "uniques": ["[+5 Science] from every [3] global followers [in non-enemy foreign cities]"]
     },
     {
         "name": "Pilgrimage",
         "type": "Founder",
-        "uniques": ["[+8 Faith] for each global city following this religion"]
+        "uniques": ["[+10 Faith] for each global city following this religion"]
     },
     {
         "name": "Tithe",
         "type": "Founder",
-        "uniques": ["[+4 Gold] from every [3] global followers [in all cities]"]
+        "uniques": ["[+5 Gold] from every [2] global followers [in all cities]"]
     },
     {
         "name": "World Church",
         "type": "Founder",
-        "uniques": ["[+5 Culture] from every [2] global followers [in foreign cities]"]
+        "uniques": ["[+3 Culture] from every [2] global followers [in foreign cities]"]
     },
 
     ////////////////////////////////////// Enhancer beliefs ///////////////////////////////////////
@@ -259,7 +259,7 @@
     {
         "name": "Defender of the Faith",
         "type": "Enhancer",
-        "uniques": ["[+35]% Strength <for [All] units> <when fighting in [Friendly Land] tiles>"]
+        "uniques": ["[+25]% Strength <for [All] units> <when fighting in [Friendly Land] tiles>"]
     },
     {
         "name": "Holy Order",
@@ -269,22 +269,22 @@
     {
         "name": "Itinerant Preachers",
         "type": "Enhancer",
-        "uniques": ["Religion naturally spreads to cities [+8] tiles away"]
+        "uniques": ["Religion naturally spreads to cities [+10] tiles away"]
     },
     {
         "name": "Just War",
         "type": "Enhancer",
-        "uniques": ["[+25]% Strength <for [All] units> <when fighting in [Enemy Land] tiles>"]
+        "uniques": ["[+15]% Strength <for [All] units> <when fighting in [Enemy Land] tiles>"]
     },
     {
         "name": "Messiah",
         "type": "Enhancer",
-        "uniques": ["[+25]% Spread Religion Strength <for [Great Prophet] units>", "[-25]% Faith cost of generating Great Prophet equivalents"]
+        "uniques": ["[+50]% Spread Religion Strength <for [Great Prophet] units>", "[-25]% Faith cost of generating Great Prophet equivalents"]
     },
     {
         "name": "Missionary Zeal",
         "type": "Enhancer",
-        "uniques": ["[+25]% Spread Religion Strength <for [Missionary] units>"]
+        "uniques": ["[+30]% Spread Religion Strength <for [Missionary] units>"]
     },
     {
         "name": "Religious Texts",
